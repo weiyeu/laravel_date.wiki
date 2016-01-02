@@ -1,17 +1,33 @@
-TODO list
+<h1>TODO list</h1>
 
-register with Email
-upload cropped profile image 
-verify email with verification link
+<ul>
+	<li>register with Email
+	<ul>
+		<li>upload cropped&nbsp;profile image&nbsp;</li>
+		<li>verify email with verification link</li>
+		<li>&nbsp;</li>
+	</ul>
+	</li>
+	<li>&nbsp;login with Email
+	<ul>
+		<li>edit profile</li>
+		<li>change password</li>
+		<li>forget password</li>
+	</ul>
+	</li>
+	<li>edit article and publish
+	<ul>
+		<li>reply to article</li>
+		<li>see user&#39;s articles list</li>
+	</ul>
+	</li>
+	<li>join match game
+	<ul>
+		<li>match users and notify users</li>
+		<li>see user&#39;s match result list</li>
+		<li>see user&#39;s match result</li>
+	</ul>
+	</li>
+</ul>
 
- login with Email
-edit profile
-change password
-forget password
-edit article and publish
-reply to article
-see user's articles list
-join match game
-match users and notify users
-see user's match result list
-see user's match result
+<p>&nbsp;</p>
