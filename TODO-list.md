@@ -4,7 +4,7 @@
 	<li>register with Email
 	<ul>
 		<li>upload cropped&nbsp;profile image</li>
-		<li>ajax check email used or valid&nbsp;</li>
+		<li>ajax check email used or valid&nbsp;(done)</li>
 		<li>verify email with verification link</li>
 	</ul>
 	</li>
