@@ -5,7 +5,7 @@
 	<ul>
 		<li>upload cropped&nbsp;profile image</li>
 		<li>ajax check email used or valid&nbsp;(done)</li>
-		<li>verify email with verification link</li>
+		<li>verify email with verification link(done)</li>
 	</ul>
 	</li>
 	<li>&nbsp;login with Email
