@@ -18,6 +18,7 @@
 	<li>edit article and publish
 	<ul>
 		<li>reply to article</li>
+		<li>insert image into article with ajax check</li>
 		<li>see user&#39;s articles list</li>
 	</ul>
 	</li>
