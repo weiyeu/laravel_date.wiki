@@ -8,15 +8,17 @@ trait ImageProcessor
      * crop image
      *
      * @param  string $imagePathname
-     * @param  string $destinationPath
+     * @param  string $prefix
      * @param  array  $selection
      * @return array 
      */
-	protected function cropImage($imagePathname, $destinationPath, $selection){
+	protected function cropImage($imagePathname, $prefix, $selection){
+		// $destinationPath
+		$destinationPath = storage_path('resource/' . $prefix);
 		// checkImage and get type
 		$type = checkImage($imagePathname);
 		// generate image name
-		$imageName = generateImageName('image',$type);
+		$imageName = generateImageName($prefix,$type);
 		// create image resource
 		$imageResource = createImageResource($imagePathname,$type);
 		// crop image resource
@@ -24,7 +26,7 @@ trait ImageProcessor
 		// save image to destination
 		imagejpeg($imageCroppedResource,$destinationPath . $imageName);
 		// image url 
-		$imageUrl = url($destinationPath . $imageName);
+		$imageUrl = url('resource/'. $prefix . $imageName);
 
 		return [
 		'imgPathname' => $destinationPath . $imageName,
@@ -35,18 +37,20 @@ trait ImageProcessor
      * generate image name
      *
      * @param  File   $imageFile
-     * @param  string $destinationPath
+     * @param  string $prefix
      * @return array
      */
-	protected function moveImage($imageFile, $destinationPath){
+	protected function moveImage($imageFile, $prefix){
+		// destinationName
+		$destinationPath = storage_path('resource/' . $prefix);
 		// generate image name
-		$imageName = generateImageName('image',$type);
+		$imageName = generateImageName($prefix,$type);
 		// move image to destination
 		$movedImageFile = $imageFile->move($destinationPath,$imageName);
 		// get movedImageFilePathname
 		$movedImagePathname = $movedImageFile->getPathname();
 		// url 
-		$movedImageUrl = url($movedImagePathname);
+		$movedImageUrl = url('resource/' . $prefix . $imageName);
 
 		return [
 		'imgPathname' => $movedImagePathname,
