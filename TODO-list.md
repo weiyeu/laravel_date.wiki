@@ -3,7 +3,7 @@
 <ul>
 	<li>register with Email
 	<ul>
-		<li>upload cropped&nbsp;profile image</li>
+		<li>upload cropped&nbsp;profile image (done)</li>
 		<li>ajax check email used or valid&nbsp;(done)</li>
 		<li>verify email with verification link(done)</li>
 	</ul>
