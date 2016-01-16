@@ -12,7 +12,7 @@
 	<ul>
 		<li>edit profile</li>
 		<li>change password</li>
-		<li>forget password</li>
+		<li>forget password(done)</li>
 	</ul>
 	</li>
 	<li>edit article and publish
