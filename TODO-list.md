@@ -10,7 +10,7 @@
 	</li>
 	<li>&nbsp;login with Email
 	<ul>
-		<li>edit profile</li>
+		<li>edit profile(done)</li>
 		<li>change password</li>
 		<li>forget password(done)</li>
 	</ul>
