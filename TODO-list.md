@@ -11,7 +11,7 @@
 	<li>&nbsp;login with Email
 	<ul>
 		<li>edit profile(done)</li>
-		<li>change password</li>
+		<li>change password(done)</li>
 		<li>forget password(done)</li>
 	</ul>
 	</li>
