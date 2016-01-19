@@ -20,7 +20,8 @@
 		<li>reply to article</li>
 		<li>insert images into article with ajax check</li>
 		<li>see user&#39;s articles list</li>
-                <li> search article by title</li>
+                <li>search article by title</li>
+                <li>notify user when article has been replied</li> 
 	</ul>
 	</li>
 	<li>join match game
