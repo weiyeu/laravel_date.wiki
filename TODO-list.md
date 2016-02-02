@@ -31,6 +31,11 @@
 		<li>see user&#39;s match result</li>
 	</ul>
 	</li>
+	<li>Delete unused image everyday
+	<ul>
+		<li>execute a script to delete unused images everyday</li>
+	</ul>
+	</li>
 </ul>
 
 <p>&nbsp;</p>
