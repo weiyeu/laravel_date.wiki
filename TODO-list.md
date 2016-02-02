@@ -21,7 +21,7 @@
 		<li>insert images into article with ajax check(done)</li>
 		<li>see user&#39;s articles list</li>
                 <li>search article by title</li>
-                <li>notify user when article has been replied (comet?)</li> 
+                <li>notify user when article has been replied (done)</li> 
 	</ul>
 	</li>
 	<li>join match game
