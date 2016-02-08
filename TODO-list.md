@@ -36,6 +36,13 @@
 		<li>execute a script to delete unused images everyday</li>
 	</ul>
 	</li>
+	<li>&nbsp;login with Facebook
+	<ul>
+		<li>edit profile(done)</li>
+		<li>change password(done)</li>
+		<li>forget password(done)</li>
+	</ul>
+	</li>
 </ul>
 
 <p>&nbsp;</p>
