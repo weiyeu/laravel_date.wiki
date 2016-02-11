@@ -42,6 +42,11 @@
 		<li>login with facebook</li>
 	</ul>
 	</li>
+	<li>Chat
+	<ul>
+		<li>chat with authorized people</li>
+	</ul>
+	</li>
 </ul>
 
 <p>&nbsp;</p>
