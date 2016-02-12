@@ -44,7 +44,9 @@
 	</li>
 	<li>Chat
 	<ul>
-		<li>chat with authorized people</li>
+	        <li>chatting synchronization issue </li>
+		<li>chat with authorized people </li>
+                <li> lower the chatting lantency</li>
 	</ul>
 	</li>
 </ul>
