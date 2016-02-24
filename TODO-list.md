@@ -36,12 +36,14 @@
 		<li>execute a script to delete unused images everyday</li>
 	</ul>
 	</li>
+        <strike>
 	<li>Facebook authentication
 	<ul>
 		<li>register with facebook</li>
 		<li>login with facebook</li>
 	</ul>
 	</li>
+        </strike>
 	<li>Chat
 	<ul>
 	        <li>chatting synchronization issue </li>
